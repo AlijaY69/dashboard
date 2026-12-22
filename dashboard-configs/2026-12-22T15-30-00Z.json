@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "target": {
+    "kind": "group",
+    "repos": [
+      "AlijaY69/power_seeking",
+      "AlijaY69/emotion_primitives",
+      "AlijaY69/compas_fairness",
+      "mereosk/llm-agent-collusion"
+    ]
+  },
+  "settings": {
+    "title": "Ali Ostowar",
+    "timezone": "Europe/Amsterdam",
+    "account": "AlijaY69"
+  }
+}
